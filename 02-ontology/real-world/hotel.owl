@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:h="http://example.org/hotel.owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room4">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Double</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room5">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Double</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room2">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Single</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room6">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Double</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room7">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Suite</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room1">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Single</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room8">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Suite</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room3">
+    <rdf:type rdf:resource="http://example.org/hotel.owl#Room"/>
+    <h:hasType>Single</h:hasType>
+    <h:pricePerNight rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</h:pricePerNight>
+    <h:isAvailable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</h:isAvailable>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Guest">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/hotel.owl#Room">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+</rdf:RDF>
