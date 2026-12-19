@@ -1,0 +1,2 @@
+timestamp_utc,scenario,threat_level,governance_result,agent_failures,human_decision,commander_note,model,report_file
+2026-12-19 17:31:52 UTC,Flood,ORANGE,APPROVED,none,Approve,,llama3.1:latest,Flood_20261219_173152.txt
