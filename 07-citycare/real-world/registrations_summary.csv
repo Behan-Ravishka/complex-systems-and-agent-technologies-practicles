@@ -1,0 +1,9 @@
+patient,age,priority,department,doctor,slot,pays,sms
+Nimal Silva,8,ROUTINE,Pediatrics,Dr. Nair,Mon 09:00,500,confirmation
+Kamal Fernando,58,EMERGENCY,Emergency Medicine,Dr. Rao (on-call),IMMEDIATE,200,confirmation
+Asha Perera,34,ROUTINE,Orthopedics,Dr. Singh,Mon 15:00,100,confirmation
+Dilini Jayasuriya,45,ROUTINE,Cardiology,Dr. Mehta,Mon 11:00,100,confirmation
+Ruwan Bandara,52,ROUTINE,Cardiology,Dr. Mehta,Wed 10:00,500,confirmation
+Sanduni Weerasinghe,39,ROUTINE,Cardiology,Dr. Mehta,Fri 12:00,200,confirmation
+Tharindu Gunawardena,61,ROUTINE,Cardiology,-,WAITLIST #1,100,waiting-list notice
+Malini Rathnayake,47,ROUTINE,Cardiology,-,WAITLIST #2,500,waiting-list notice
