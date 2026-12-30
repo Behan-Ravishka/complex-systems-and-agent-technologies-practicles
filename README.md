@@ -3,8 +3,8 @@
 Eight practicals from the **Complex Systems and Agent Technology** module. Each practical is run as taught in the lectures and then **extended into one real-world use case**.
 Every folder contains the code, a README with step-by-step run instructions, my own screenshots as evidence, and the results.
 
-> 🎥 **Video demonstration:** VIDEO_LINK_HERE
-> 📄 **Booklet (PDF):** DRIVE LINK
+> 🎥 **Video demonstration:** https://drive.google.com/file/d/12JbMeyE_T26ETMCV90rld9ohCSzoNe1l/view?usp=drive_link
+> 📄 **Booklet (PDF):** (https://drive.google.com/file/d/1v5ukELF_iXhe9H-YqPi6Xgz5r26VY4uH/view?usp=sharing)
 
 ## The eight practicals
 
