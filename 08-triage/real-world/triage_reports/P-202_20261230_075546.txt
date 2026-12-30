@@ -1,0 +1,7 @@
+TRIAGE REPORT - P-202
+Generated (UTC): 20261230_075546
+Early warning score (calculated by software): 0 - LOW
+Recommended response: Routine monitoring
+Educational demo - a clinician must review this report.
+------------------------------------------------------------
+P-202 | Routine monitoring recommended due to low early warning score. However, reviewed ankle sprain guidelines to ensure appropriate management.

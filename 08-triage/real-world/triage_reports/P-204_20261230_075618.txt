@@ -1,0 +1,7 @@
+TRIAGE REPORT - P-204
+Generated (UTC): 20261230_075618
+Early warning score (calculated by software): 3 - LOW-MEDIUM
+Recommended response: Urgent ward-based review (one parameter scores 3)
+Educational demo - a clinician must review this report.
+------------------------------------------------------------
+P-204. The patient has a low-medium NEWS2 score, indicating a need for urgent ward-based review. The patient's vital signs show a mild cough, low oxygen reading, and a respiratory rate of 18 per min. The recommended response is to have an urgent ward-based review. However, I need to confirm this with a clinician.

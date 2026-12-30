@@ -1,0 +1,7 @@
+TRIAGE REPORT - P-201
+Generated (UTC): 20261230_075525
+Early warning score (calculated by software): 6 - MEDIUM
+Recommended response: Urgent response: clinician review now, observations at least hourly
+Educational demo - a clinician must review this report.
+------------------------------------------------------------
+P-201 | The patient's early warning score is MEDIUM, indicating an urgent response is required. The patient is experiencing respiratory distress, with a respiratory rate of 24 per min and SpO2 of 93%. The recommended response is for a clinician to review the patient now and perform observations at least hourly.

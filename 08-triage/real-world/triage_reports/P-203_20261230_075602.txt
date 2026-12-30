@@ -1,0 +1,7 @@
+TRIAGE REPORT - P-203
+Generated (UTC): 20261230_075602
+Early warning score (calculated by software): 16 - HIGH
+Recommended response: Emergency response: senior clinician / critical-care team now
+Educational demo - a clinician must review this report.
+------------------------------------------------------------
+P-203: High-risk patient with fever, confusion, and fainting. Early warning score: 16 (HIGH). Recommended response: Emergency response: senior clinician/critical-care team now.

@@ -1,0 +1,5 @@
+,patient,age,complaint,NEWS2,band,single_red_score,response,agent,tool_calls,seconds
+1,P-203,71,"confusion, fever, feels faint",16,HIGH,True,Emergency response: senior clinician / critical-care team now,ok,6,18
+2,P-201,62,"cough and fever for 2 days, breathless",6,MEDIUM,False,"Urgent response: clinician review now, observations at least hourly",ok,10,20
+3,P-204,45,"mild cough, oxygen reading low at rest",3,LOW-MEDIUM,True,Urgent ward-based review (one parameter scores 3),ok,10,29
+4,P-202,24,twisted ankle,0,LOW,False,Routine monitoring,ok,10,19
