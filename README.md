@@ -36,7 +36,7 @@ Practicals 6 and 8 use a **free Colab T4 GPU** and the model `llama3.1:latest`, 
 └── 08-triage/
 ```
 
-Each folder has the same layout: lecture practical, a `real-world/` upgrade (or a Part 2 inside the notebook for 6 to 8), and a `screenshots/` folder named after the booklet screenshot numbers.
+Each folder has the same layout: lecture practical, a `real-world/` upgrade (or a Part 2 inside the notebook for 6 to 8), with evidences.
 
 ## Environments and versions
 
