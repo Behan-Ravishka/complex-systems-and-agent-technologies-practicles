@@ -16,12 +16,19 @@ env/
 .mypy_cache/
 .ruff_cache/
 .coverage
+__pycache__/
+.ipynb_checkpoints/
 
 # Local secrets
 .env
 .env.*
 !.env.example
+.venv*/
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# Ollama models
+ollama_models/
+
